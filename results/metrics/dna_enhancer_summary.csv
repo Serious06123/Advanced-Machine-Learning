@@ -1,0 +1,3 @@
+Dataset,Epochs,Precision,GPUs,Train_min,Test_FBD,Test_PPL,Best_Ckpt,Status
+MEL2,200,"16-mixed(AMP-CNN,FP32-jvp)",2,227.9,22.466279983520508,,/kaggle/working/results/enhancer_mel2/checkpoints/epoch_129.ckpt,OK
+FlyBrain,200,"16-mixed(AMP-CNN,FP32-jvp)",2,285.4,16.58328628540039,,/kaggle/working/results/enhancer_flybrain/checkpoints/epoch_073.ckpt,OK

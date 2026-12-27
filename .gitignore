@@ -1,0 +1,41 @@
+# Python / environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Upstream author repository (cloned dynamically inside notebooks)
+fisher-flow/
+
+# Large model checkpoints & weights
+*.ckpt
+*.pt
+*.pth
+*.pth.tar
+*.bin
+*.safetensors
+
+# Raw datasets & archives
+data/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.pkl
+*.fa
+*.fai
+*.mmap
+*.bw
+*.bed
+*.bed.gz
+*.tbi
+*.tsv
+
+# Local logs, scratch files & secrets
+*.log
+log*.txt
+kaggle.json
+.env
+.DS_Store
+Thumbs.db
